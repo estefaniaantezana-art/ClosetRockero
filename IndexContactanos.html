@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactactanos</title>
+    <link rel="stylesheet" href="Contactanos.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header>
+        <div class="relative bg-[url('assets/telefono.png')] bg-cover bg-center h-[623px] w-screen"></div>
+        <nav class="menu absolute top-0 left-0 w-full flex items-center justify-between px-49px py-16px text-white z-50" mt-21px mt mb-21px ml-49px mr-49px>
+  
+            <!-- Logo -->
+             <a href="index.html">
+                <img class="27px w-121px" src="assets/logo.png" alt="Logo"> </a>
+
+            <!-- Menú principal -->
+            <ul class="flex gap-6 menu">
+                <li class="relative submenu">
+                    <a href="Tienda.html" class="hover:text-gray-300">Tienda ▼</a>
+                    <ul class="absolute left-0 top-full mt-2  text-white hidden submenu-items shadow-lg">
+                        <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Novedades</a></li>
+                        <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Ofertas</a></li>
+                        <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Colecciones</a></li>
+                        <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Tamaños</a></li>
+                    </ul>
+                </li>
+          
+
+                <li><a href="IndexContactanos.html" class="hover:text-gray-300">Contáctanos</a></li>
+
+                <li class="relative submenu">
+                    <a href="MiCuenta.html" class="hover:text-gray-300">Mi cuenta ▼</a>
+                    <ul class="absolute left-0 top-full mt-2 bg-black text-white hidden submenu-items shadow-lg">
+                        <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Registro/Inicio de sesión</a></li>
+                     <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Carrito de compras</a></li>
+                        <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Historial de compras</a></li>
+                        <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Lista de deseos</a></li>
+                     <li><a href="#" class="block px-4 py-2 hover:bg-gray-700">Seguimiento de pedidos</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- Iconos -->
+            <div class="flex items-center gap-4">
+                <button id="carrito">
+                    <img src="assets/carrito.png" alt="carrito de compra" class="h-60px w-62px">
+                </button>
+                <img src="assets/busqueda.png" alt="buscador" class="ml-79px w207px- cursor-pointer">
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Sucursales -->
+<section class="text-center">
+  <h2 class="Sucursales text-2xl font-semibold">
+    Comunícate con un asesor de venta en cualquier momento y desde cualquier lugar.
+  </h2>
+
+  <div class="flex flex-wrap justify-center gap-[180px] items-start pb-20">
+    <!-- Cochabamba -->
+    <div class="w-[280px] flex flex-col items-center text-center">
+      <a href="https://maps.app.goo.gl/vVgeutN7EUd5ezrE7" class="flex flex-col items-center">
+        <h3 class="text-[48px] font-bold mb-6 text-center">Cochabamba</h3>
+        <img class="w-[120px] h-[120px] object-contain mb-6 mx-auto" src="assets/map-pin.png" alt="Mapa Cochabamba">
+        <p class="text-[30px] italic leading-tight text-center">Parque Fidel Anze</p>
+      </a>
+    </div>
+
+    <!-- La Paz -->
+    <div class="w-[280px] flex flex-col items-center text-center">
+      <a href="https://www.google.com/maps/place/Typica+Caf%C3%A9/@-16.5110113,-68.1245557,17z/" class="flex flex-col items-center">
+        <h3 class="text-[48px] font-bold mb-6 text-center">La Paz</h3>
+        <img class="w-[120px] h-[120px] object-contain mb-6 mx-auto" src="assets/map-pin.png" alt="Mapa La Paz">
+        <p class="text-[30px] italic leading-tight text-center">Av. 6 de Agosto 2584</p>
+      </a>
+    </div>
+
+    <!-- Santa Cruz -->
+    <div class="w-[280px] flex flex-col items-center text-center">
+      <a href="https://www.google.com/maps/place/Avenida+Monse%C3%B1or+Rivero+%26+Ca%C3%B1ada+Strongest,+Santa+Cruz+de+la+Sierra/" class="flex flex-col items-center">
+        <h3 class="text-[48px] font-bold mb-6 text-center">Santa Cruz</h3>
+        <img class="w-[120px] h-[120px] object-contain mb-6 mx-auto" src="assets/map-pin.png" alt="Mapa Santa Cruz">
+        <p class="text-[30px] italic leading-tight text-center">
+          Avenida Monseñor Rivero<br>& Cañada Strongest
+        </p>
+      </a>
+    </div>
+  </div>
+</section>
+    <!-- contacto -->
+    <div class="isolate bg-sky-900 px-6 py-24 sm:py-32 lg:px-8">
+        <div aria-hidden="true" class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80">
+            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="relative left-1/2 -z-10 aspect-1155/678 w-144.5 max-w-none -translate-x-1/2 rotate-30 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-20 sm:left-[calc(50%-40rem)] sm:w-288.75"></div>
+        </div>
+        <div class="mx-auto max-w-2xl text-center">
+            <h2 class="text-4xl font-semibold tracking-tight text-balance text-white sm:text-5xl">Contáctanos</h2>
+            <p class="mt-2 text-lg/8 text-gray-400">Si quieres que nos pongamos en contacto contigo deja tus datos a continuación</p>
+        </div>
+        <form  method="POST" class="mx-auto mt-16 max-w-xl sm:mt-20">
+        <div class="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
+            <div>
+                <label for="first-name" class="block text-sm/6 font-semibold text-white">Nombre y apellido</label>
+                <div class="mt-2.5">
+                <input id="first-name" type="text" name="first-name" autocomplete="given-name" class="block w-full rounded-md bg-white/5 px-3.5 py-2 text-base text-white outline-1 -outline-offset-1 outline-white/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500" />
+            </div>
+        </div>
+        <div>
+            <label for="last-name" class="block text-sm/6 font-semibold text-white">Correo electrónico</label>
+            <div class="mt-2.5">
+                <input id="last-name" type="text" name="last-name" autocomplete="family-name" class="block w-full rounded-md bg-white/5 px-3.5 py-2 text-base text-white outline-1 -outline-offset-1 outline-white/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500" />
+            </div>
+        </div>
+        <div class="sm:col-span-2">
+            <label for="phone-number" class="block text-sm/6 font-semibold text-white">Número de teléfono</label>
+            <div class="mt-2.5">
+                <div class="flex rounded-md bg-white/5 outline-1 -outline-offset-1 outline-white/10 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-indigo-500">
+                    <div class="grid shrink-0 grid-cols-1 focus-within:relative">
+                        <select id="country" name="country" autocomplete="country" aria-label="Country" class="col-start-1 row-start-1 w-full appearance-none rounded-md bg-transparent py-2 pr-7 pl-3.5 text-base text-gray-400 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6">
+                            <option>US</option>
+                            <option>BO</option>
+                            <option>EU</option>
+                        </select>
+                        <svg viewBox="0 0 16 16" fill="currentColor" data-slot="icon" aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 mr-2 size-5 self-center justify-self-end text-gray-400 sm:size-4">
+                            <path d="M4.22 6.22a.75.75 0 0 1 1.06 0L8 8.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 7.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <input id="phone-number" type="text" name="phone-number" placeholder="123-456-7890" class="block min-w-0 grow bg-transparent py-1.5 pr-3 pl-1 text-base text-white placeholder:text-gray-500 focus:outline-none sm:text-sm/6" />
+                </div>
+            </div>
+        </div>
+        <div class="sm:col-span-2">
+            <label for="message" class="block text-sm/6 font-semibold text-white">Mensaje</label>
+            <div class="mt-2.5">
+                <textarea id="message" name="message" rows="4" class="block w-full rounded-md bg-white/5 px-3.5 py-2 text-base text-white outline-1 -outline-offset-1 outline-white/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500"></textarea>
+            </div>
+        </div>
+      <div class="flex gap-x-4 sm:col-span-2">
+            <div class="flex h-6 items-center">
+                <div class="group relative inline-flex w-8 shrink-0 rounded-full bg-white/5 p-px inset-ring inset-ring-white/10 outline-offset-2 outline-indigo-500 transition-colors duration-200 ease-in-out has-checked:bg-indigo-500 has-focus-visible:outline-2">
+                    <span class="size-4 rounded-full bg-white shadow-xs ring-1 ring-gray-900/5 transition-transform duration-200 ease-in-out group-has-checked:translate-x-3.5"></span>
+                    <input id="agree-to-policies" type="checkbox" name="agree-to-policies" aria-label="Agree to policies" class="absolute inset-0 appearance-none focus:outline-hidden" />
+                </div>
+            </div>
+            <label for="agree-to-policies" class="text-sm/6 text-gray-400">
+                Al seleccionar esta opción, aceptas nuestra 
+                <a href="#" class="font-semibold whitespace-nowrap text-indigo-400">política de privacidad.</a>.
+            </label>
+            </div>
+        </div>
+        <div class="mt-10">
+            <button type="button" class="block w-full rounded-md bg-indigo-500 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-xs hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500" onclick="alert('Gracias por tu interés, un asesor de venta se comunicará contigo')">
+                Contactar
+            </button>
+        </div>   
+
+    </div> 
+    
+
+     <!-- Footer -->
+    <footer class="bg-[#232323] text-white h-[238px] flex items-center bg-cover m-0 p-0">
+        <div class="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8 items-center px-8">
+    
+            <!-- Columna izquierda -->
+            <div class="space-y-3 text-sm leading-tight">
+                <p>
+                    <a href="https://wa.link/aq4fg1">WhatsApp |</a> 
+                    <a href="https://www.google.com/maps/place/Zurco+-+Musica,+Vinilos+%26+m%C3%A1s,+Parque+Fidel+Anze,+Cochabamba/data=!4m2!3m1!1s0x93e375318c7d7a53:0xea9d0cd3d194cc90?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI1LjEyLjEYACDXggMqbCw5NDI0MjUzMiw5NDIyMzI5OSw5NDIxNjQxMyw5NDIxMjQ5Niw5NDIwNzM5NCw5NDIwNzUwNiw5NDIwODUwNiw5NDIxNzUyMyw5NDIxODY1Myw5NDIyOTgzOSw0NzA4NDM5Myw5NDIxMzIwMEICQk8%3D&skid=526a5a09-3871-4cbe-941b-849f339e9348" target="_blank" rel="noopener noreferrer" class="hover:underline">Ubicación</a>
+                </p>
+                <p>
+                    Síguenos:
+                    <a href="https://www.instagram.com/closet_delrockero/" target="_blank" rel="noopener noreferrer" class="hover:underline">Instagram</a> |
+                    <a href="https://www.tiktok.com/@closet.del.rockero" target="_blank" rel="noopener noreferrer" class="hover:underline">TikTok</a> |
+                    <a href="https://www.facebook.com/closetdelrockero/?locale=es_LA" target="_blank" rel="noopener noreferrer" class="hover:underline">Facebook</a> |
+                </p>
+            </div>
+
+            <!-- Columna central -->
+            <div class="col-span-2 text-center">
+                <p class="font-bold text-base mb-3 text-lg">
+                    <a href="index.html" class="hover:text-gray-300 transition-colors">Inicio</a> |
+                    <a href="Tienda.html" class="hover:text-gray-300 transition-colors">Tienda</a> |
+                    <a href="IndexContactanos.html" class="hover:text-gray-300 transition-colors">Contáctanos</a> |
+                    <a href="MiCuenta.html" class="hover:text-gray-300 transition-colors">Mi cuenta</a> |
+                    <a href="InfoImportante.html" class="hover:text-gray-300 transition-colors">Información</a>
+                </p>
+                <p class="text-xs leading-relaxed text-gray-300">
+                    © 2025 Closet Rockero – Todos los derechos reservados |
+                    <a href="#privacidad" class="hover:underline">Políticas de privacidad</a> |
+                    <a href="#terminos" class="hover:underline">Términos y condiciones</a>
+                </p>
+            </div>
+
+            <!-- Columna derecha (logo) -->
+            <div class="flex justify-center md:justify-end">
+                <img src="assets/logo.png" alt="Closet del Rockero logo" class="w-[173.66px] h-[146.83px] object-contain">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

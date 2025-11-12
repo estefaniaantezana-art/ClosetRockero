@@ -1,0 +1,235 @@
+
+@font-face { 
+  src: url('Closet rockero/fonts/ProductSans-Regular.ttf') format('truetype'); 
+  font-weight: normal; 
+  font-style: normal; 
+  font-family: 'ProductSans'; 
+ } 
+html {
+  font-family: "ProductSans", sans-serif, Arial; 
+}
+
+/* Menú */
+
+.menu{
+  font-size: 16px;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  display: flex;
+  gap: 79px;
+  margin: 0;
+  gap: 79px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 49px;
+  padding-right: 49px;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white; 
+  font-weight: bold;
+}
+
+/* Submenú oculto */
+.submenu-items {
+  display: none;
+  position: absolute;
+  top: 100%;      
+  left: 0;
+  background: black; 
+  list-style: none;
+  padding: 10px 0;
+  min-width: 150px;
+}
+
+.submenu-items li a {
+  padding: 8px 15px;
+  display: block;
+  color: white;
+}
+
+/* Mostrar al pasar el mouse */
+.submenu:hover .submenu-items {
+  display: block;
+}
+
+/* Opcional: efecto hover */
+.submenu-items li a:hover {
+  background: #444;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px; 
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+/* Los más vendidos */
+.carrusel {
+  text-align: center;
+  margin: 50px auto;
+  width: 90%; 
+  font-weight: bold;
+  font-style: italic;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 140px;
+  padding-top: 60px;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #304D6D;
+} 
+
+.cont_carrusel {
+  position: relative;
+  display: flex;
+  align-items: center; 
+}
+
+.poleras_carrusel {
+  display: flex;
+  gap: 67px;
+  overflow: hidden;
+  flex: 1;
+  justify-content: center;
+  width: 320px;
+  height: 394px;
+}
+
+/* .botonIzquierdo {
+  width: 90px;
+  height: 90px;
+  gap: 39px;
+}
+
+.botonDerecho {
+  width: 90px;
+  height: 90px;
+  gap: 39px;
+} */
+
+/* Artistas y bandas destacadas */
+.bandasDestacadas {
+  text-align: center;
+  margin: 50px auto;
+  width: 90%; 
+  font-weight: bold;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 140px;
+  padding-top: 60px;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #304D6D;
+} 
+
+.contBandas {
+  position: relative;
+  display: flex;
+  align-items: center; 
+}
+
+
+
+p {
+  margin: 25px 50px 75px 100px;
+}
+
+.artistas{
+    margin: auto;
+    width: 320%;
+}
+
+.redes{
+  font-size: 48px;
+  color: white;
+  font-weight: bold;
+
+}
+
+.beneficios {
+align-items: center;
+}
+
+/* .caja{
+    background-image: url(assets/fondo.png);
+    height: 492px;
+    width: 1440px; 
+    color: white;
+} */
+
+/* .imagen_caja {
+  
+} */
+
+@media (max-width: 768px) {
+  .features-container {
+    gap: 20px; /* Reduce el espacio entre elementos en pantallas pequeñas */
+  }
+  .feature-item {
+    max-width: 45%; /* Dos columnas en pantallas medianas */
+    }
+  }
+
+@media (max-width: 480px) {
+  .feature-item {
+    max-width: 80%; /* Una columna en pantallas muy pequeñas */
+  }
+  .feature-item img {
+    width: 60px;
+    height: 60px;
+  }
+  .feature-item p {
+    font-size: 0.8em;
+  }
+}
+
+
+/* Animaciones */
+.card {
+  /* width: 200px;
+  height: 250px; */
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin: 20px;
+}
+        
+/* Efecto hover suave */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+        
+/* Efecto al hacer clic */
+.card:active {
+  transform: scale(0.95);
+}
+        
+.card h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+        
+.card p {
+  color: #666;
+  font-size: 14px;
+}
+
+
+/* carrusel infinito */

@@ -1,0 +1,87 @@
+
+html {
+  font-family: "ProductSans", sans-serif, Arial; 
+}
+
+/* Menú */
+
+.menu{
+  font-size: 16px;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  display: flex;
+  gap: 79px;
+  margin: 0;
+  gap: 79px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 49px;
+  padding-right: 49px;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white; 
+  font-weight: bold;
+}
+
+/* Submenú oculto */
+.submenu-items {
+  display: none;
+  position: absolute;
+  top: 100%;      
+  left: 0;
+  background: black; 
+  list-style: none;
+  padding: 10px 0;
+  min-width: 150px;
+}
+
+.submenu-items li a {
+  padding: 8px 15px;
+  display: block;
+  color: white;
+}
+
+/* Mostrar al pasar el mouse */
+.submenu:hover .submenu-items {
+  display: block;
+}
+
+/* Opcional: efecto hover */
+.submenu-items li a:hover {
+  background: #444;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px; 
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+.Sucursales {
+  padding-top: 154px;
+  padding-bottom: 149px;
+  text-align: center;
+  margin: 50px auto;
+  width: 90%; 
+  font-weight: bold;
+  font-style: italic;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 140px;
+  padding-top: 60px;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #304D6D;
+} 
